@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "com.example.anew";
+option java_multiple_files = true;
+
+message JokeStore {
+  repeated string jokes = 1;
+}
